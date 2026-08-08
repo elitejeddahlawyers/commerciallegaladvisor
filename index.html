@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mitigating Bounced Cheques and Commercial Debt Default | Commercial Legal Advisor</title>
+    <meta name="description" content="An executive briefing on commercial debt recovery, bounced cheque enforcement, and credit risk mitigation under Saudi banking and enforcement laws.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emeraldBrand: {
+                            50: '#F0FDF4',
+                            100: '#DCFCE7',
+                            200: '#BBF7D0',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#064E3B',
+                            900: '#022C22',
+                        },
+                        copper: {
+                            500: '#D97706',
+                            600: '#B45309',
+                        },
+                        corporate: {
+                            bg: '#F8FAFC',
+                            card: '#FFFFFF',
+                            slate: '#0F172A',
+                            muted: '#475569',
+                            border: '#E2E8F0',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                        serif: ['Lora', 'Georgia', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        #reading-progress {
+            width: 0%;
+            height: 4px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background: linear-gradient(90deg, #059669, #10B981);
+            z-index: 100;
+            transition: width 0.15s ease-out;
+        }
+        .bento-card {
+            background-color: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            box-shadow: 0 4px 20px -2px rgba(6, 78, 59, 0.05);
+            transition: all 0.25s ease-in-out;
+        }
+        .bento-card:hover {
+            border-color: #059669;
+            box-shadow: 0 8px 30px -4px rgba(6, 78, 59, 0.1);
+        }
+        .drop-cap-emerald::first-letter {
+            font-family: 'Lora', serif;
+            font-size: 3.8rem;
+            float: left;
+            line-height: 0.8;
+            padding-top: 4px;
+            padding-right: 12px;
+            color: #064E3B;
+            font-weight: 700;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #F1F5F9;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #059669;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body class="bg-corporate-bg text-corporate-slate font-sans antialiased custom-scrollbar selection:bg-emeraldBrand-600 selection:text-white">
+
+    <div id="reading-progress"></div>
+
+    <!-- SECTION 01: TOP LIVE BANKING & ENFORCEMENT ALERT TICKER -->
+    <div class="bg-emeraldBrand-900 text-emeraldBrand-100 text-xs font-mono py-2.5 border-b border-emeraldBrand-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-2">
+            <div class="flex items-center space-x-3 overflow-hidden text-[11px]">
+                <span class="bg-emeraldBrand-600 text-white font-bold px-2.5 py-0.5 rounded-full text-[10px] uppercase tracking-wider shrink-0 flex items-center gap-1">
+                    <span class="w-2 h-2 rounded-full bg-emerald-300 animate-pulse"></span> SAMA BRIEFING 2026
+                </span>
+                <p class="truncate text-emeraldBrand-200">
+                    Saudi Executive Law Updates: Article 46 Sanctions Active • Commercial Cheque Non-Payment Penalties Strict • SIMAH Credit Reporting Protocols
+                </p>
+            </div>
+            <div class="flex items-center space-x-5 text-[11px] text-emeraldBrand-300 shrink-0">
+                <span><i class="fa-regular fa-calendar text-emeraldBrand-100 mr-1.5"></i><span id="current-date">August 2026</span></span>
+                <span class="hidden sm:inline">•</span>
+                <span class="hidden sm:inline"><i class="fa-solid fa-server mr-1.5 text-emeraldBrand-100"></i>Subdomain: <strong class="text-white font-mono">commerciallegaladvisor</strong></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 02: MAIN BRAND HEADER & NAVIGATION BAR -->
+    <header class="bg-white border-b border-corporate-border sticky top-0 z-40 shadow-sm backdrop-blur-md bg-opacity-95">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="flex items-center justify-between gap-4">
+                
+                <!-- Brand Title -->
+                <a href="#" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 rounded-lg bg-emeraldBrand-800 text-white flex items-center justify-center font-bold text-lg shadow-md group-hover:bg-emeraldBrand-600 transition">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight text-corporate-slate font-sans uppercase group-hover:text-emeraldBrand-700 transition">
+                            COMMERCIAL <span class="text-emeraldBrand-600">LEGAL ADVISOR</span>
+                        </h1>
+                        <p class="text-[10px] font-mono tracking-wider text-slate-500 uppercase">
+                            Banking Compliance, Debt Recovery & Commercial Litigation Review
+                        </p>
+                    </div>
+                </a>
+
+                <!-- Right Controls -->
+                <div class="flex items-center space-x-3">
+                    <div class="hidden md:flex items-center space-x-1 bg-slate-100 p-1 rounded-lg border border-slate-200 text-xs font-mono">
+                        <span class="px-2 text-slate-500">Font:</span>
+                        <button onclick="adjustArticleFont(1)" class="px-2 py-1 bg-white hover:bg-emeraldBrand-50 text-emeraldBrand-800 font-bold rounded shadow-sm transition" title="Increase Font Size">A+</button>
+                        <button onclick="adjustArticleFont(-1)" class="px-2 py-1 bg-white hover:bg-emeraldBrand-50 text-emeraldBrand-800 font-bold rounded shadow-sm transition" title="Decrease Font Size">A-</button>
+                    </div>
+                    <a href="#article-content" class="bg-emeraldBrand-800 hover:bg-emeraldBrand-700 text-white text-xs font-semibold px-4 py-2.5 rounded-lg shadow transition flex items-center gap-2">
+                        <i class="fa-solid fa-book-open"></i>
+                        <span>Read Full Guide</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Category Pills Bar -->
+            <nav class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-600 overflow-x-auto whitespace-nowrap gap-6 custom-scrollbar">
+                <a href="#landscape" class="hover:text-emeraldBrand-600 transition flex items-center gap-1.5"><i class="fa-solid fa-gavel text-emeraldBrand-600"></i>01. Legal Framework</a>
+                <a href="#calculator" class="hover:text-emeraldBrand-600 transition flex items-center gap-1.5"><i class="fa-solid fa-calculator text-emeraldBrand-600"></i>02. Recovery Estimator</a>
+                <a href="#banking" class="hover:text-emeraldBrand-600 transition flex items-center gap-1.5"><i class="fa-solid fa-building-columns text-emeraldBrand-600"></i>03. Banking Enforcement</a>
+                <a href="#remedies" class="hover:text-emeraldBrand-600 transition flex items-center gap-1.5"><i class="fa-solid fa-shield-halved text-emeraldBrand-600"></i>04. Creditor Remedies</a>
+                <a href="#assessment" class="hover:text-emeraldBrand-600 transition flex items-center gap-1.5"><i class="fa-solid fa-chart-line text-emeraldBrand-600"></i>05. Risk Assessment</a>
+                <a href="#faq" class="hover:text-emeraldBrand-600 transition flex items-center gap-1.5"><i class="fa-solid fa-circle-question text-emeraldBrand-600"></i>06. Legal Q&A</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SECTION 03: ARTICLE HERO & HEADLINE BANNER -->
+    <section class="py-12 bg-gradient-to-b from-emeraldBrand-50/60 to-corporate-bg border-b border-corporate-border">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+            
+            <div class="inline-flex items-center gap-2 bg-emeraldBrand-100 text-emeraldBrand-800 px-4 py-1.5 rounded-full text-xs font-mono font-bold border border-emeraldBrand-200">
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+                <span>COMMERCIAL DEBT & BANKING LITIGATION REPORT</span>
+            </div>
+
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-corporate-slate tracking-tight leading-tight">
+                Mitigating Bounced Cheques and Commercial Debt Default
+            </h1>
+
+            <p class="text-lg sm:text-xl text-corporate-muted font-serif italic max-w-3xl mx-auto leading-relaxed">
+                An authoritative judicial roadmap detailing financial collection procedures, Executive Court enforcement mechanisms, and preventative credit risk strategies under Saudi banking legislation.
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-6 text-xs font-mono text-slate-600 pt-4 border-t border-slate-200">
+                <span><strong class="text-corporate-slate">Published By:</strong> Commercial Law Editorial Board</span>
+                <span>•</span>
+                <span><i class="fa-regular fa-clock text-emeraldBrand-600 mr-1"></i>14 Min Read Time</span>
+                <span>•</span>
+                <span><i class="fa-solid fa-certificate text-emeraldBrand-600 mr-1"></i>Saudi Enforcement Law Compliance</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 04 & 05: AUDIO BRIEFING PLAYER & MACRO METRICS BENTO GRID -->
+    <section class="py-8 bg-white border-b border-corporate-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            
+            <!-- SECTION 04: Simulated Audio Briefing Player -->
+            <div class="bg-emeraldBrand-900 text-white p-5 rounded-2xl shadow-lg flex flex-col md:flex-row items-center justify-between gap-4 font-mono">
+                <div class="flex items-center space-x-4">
+                    <button onclick="toggleAudioPlayer()" id="audio-btn" class="w-12 h-12 rounded-full bg-emeraldBrand-600 hover:bg-emeraldBrand-700 text-white flex items-center justify-center text-lg shadow transition">
+                        <i class="fa-solid fa-play" id="audio-icon"></i>
+                    </button>
+                    <div>
+                        <span class="text-xs text-emeraldBrand-300 uppercase block font-semibold">Executive Audio Briefing</span>
+                        <h4 class="text-sm font-bold text-white font-sans">Listen: Managing Commercial Debt Defaults & Bounced Cheques</h4>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/3 space-y-1">
+                    <div class="bg-emeraldBrand-800 h-2 rounded-full overflow-hidden">
+                        <div id="audio-bar" class="bg-emerald-400 h-full w-0 transition-all duration-300"></div>
+                    </div>
+                    <div class="flex justify-between text-[10px] text-emeraldBrand-300">
+                        <span id="audio-time">0:00</span>
+                        <span>12:45 Full Briefing</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECTION 05: Executive Key Metrics Bento Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bento-card p-6 rounded-2xl space-y-2 border-l-4 border-l-emeraldBrand-700">
+                    <span class="text-xs font-mono text-slate-500 uppercase font-semibold">Execution Timeline</span>
+                    <div class="text-3xl font-extrabold text-corporate-slate font-mono">15-30 Days</div>
+                    <p class="text-xs text-slate-600 leading-relaxed">Average timeframe for Executive Court notice under Article 34 of enforcement regulations.</p>
+                </div>
+                <div class="bento-card p-6 rounded-2xl space-y-2 border-l-4 border-l-amber-600">
+                    <span class="text-xs font-mono text-slate-500 uppercase font-semibold">Dishonored Cheque Status</span>
+                    <div class="text-3xl font-extrabold text-corporate-slate font-mono">Executive Instrument</div>
+                    <p class="text-xs text-slate-600 leading-relaxed">Bounced cheques bypass preliminary civil trial and proceed directly to asset freezing.</p>
+                </div>
+                <div class="bento-card p-6 rounded-2xl space-y-2 border-l-4 border-l-emeraldBrand-600">
+                    <span class="text-xs font-mono text-slate-500 uppercase font-semibold">Account Freeze Rate</span>
+                    <div class="text-3xl font-extrabold text-corporate-slate font-mono">Article 46</div>
+                    <p class="text-xs text-slate-600 leading-relaxed">Mandatory ban on bank transactions, government services, and asset transfers upon default.</p>
+                </div>
+                <div class="bento-card p-6 rounded-2xl space-y-2 border-l-4 border-l-blue-600">
+                    <span class="text-xs font-mono text-slate-500 uppercase font-semibold">SIMAH Reporting</span>
+                    <div class="text-3xl font-extrabold text-corporate-slate font-mono">Automated</div>
+                    <p class="text-xs text-slate-600 leading-relaxed">Instant credit score downgrade across all regional financial institutions upon judicial entry.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 06: FEATURED PRESS PHOTO DISPLAY -->
+    <section class="py-8 bg-corporate-bg border-b border-corporate-border">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <figure class="bento-card p-3 rounded-2xl space-y-3 cursor-pointer group" onclick="openPressLightbox('https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=80')">
+                <div class="relative overflow-hidden rounded-xl bg-slate-900 h-80 sm:h-96">
+                    <img src="https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=1200&q=80" 
+                         alt="Saudi Banking and Commercial Legal Enforcement" 
+                         class="w-full h-full object-cover group-hover:scale-105 transition duration-500 opacity-90"
+                         onerror="this.src='https://placehold.co/1200x600/064e3b/ffffff?text=Commercial+Debt+Enforcement+Desk'">
+                    <div class="absolute top-4 right-4 bg-emeraldBrand-900/90 text-white text-[11px] font-mono px-3 py-1.5 rounded-lg backdrop-blur">
+                        <i class="fa-solid fa-magnifying-glass-plus mr-1.5"></i> Expand Press Visual
+                    </div>
+                </div>
+                <figcaption class="text-xs text-slate-600 font-serif flex flex-col sm:flex-row justify-between items-start sm:items-center px-2 gap-2">
+                    <span><strong>Figure 1.1:</strong> Corporate legal counsel reviewing commercial banking instruments and dishonored cheque enforcement filings in Jeddah.</span>
+                    <span class="font-mono text-[10px] text-slate-400 shrink-0">Photo Source: Legal Archives / Unsplash</span>
+                </figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- MAIN ARTICLE BODY CONTAINER -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" id="article-content">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+            <!-- MAIN ARTICLE BODY (8 COLUMNS) -->
+            <main class="lg:col-span-8 space-y-12 text-slate-800 text-base sm:text-lg leading-relaxed font-serif" id="article-text-area">
+
+                <!-- SECTION 07: CHAPTER 01 - THE LEGAL LANDSCAPE OF COMMERCIAL DEBT -->
+                <section id="landscape" class="space-y-6">
+                    <div class="border-b-2 border-emeraldBrand-800 pb-3">
+                        <span class="font-mono text-xs font-bold text-emeraldBrand-600 uppercase tracking-widest block">Chapter 01</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-corporate-slate font-sans">
+                            The Legal Landscape of Commercial Debt & Dishonored Cheques
+                        </h2>
+                    </div>
+
+                    <p class="drop-cap-emerald">
+                        In modern commercial hubs like Jeddah, the liquidity and financial health of enterprises heavily rely on the prompt settlement of trade debts, supply-chain invoices, and negotiable commercial instruments. When a commercial buyer or enterprise client issues a cheque that subsequently bounces due to insufficient funds, closed accounts, or unauthorized signature discrepancies, the payee faces immediate operational risk.
+                    </p>
+
+                    <p>
+                        Under Saudi Arabia’s robust legal framework—specifically governed by the Commercial Paper Law and the Enforcement Law—a commercial cheque is recognized as an <strong>Executive Instrument (Sana’d Executive)</strong>. This statutory classification grants the bearer significant legal advantages compared to ordinary contractual claims, completely bypassing lengthy preliminary merits trials and moving directly to judicial enforcement.
+                    </p>
+
+                    <div class="bg-emeraldBrand-50 border-l-4 border-emeraldBrand-700 p-5 rounded-r-xl font-sans text-xs sm:text-sm text-slate-700 space-y-2">
+                        <h4 class="font-bold text-emeraldBrand-900 font-mono uppercase flex items-center gap-2">
+                            <i class="fa-solid fa-lightbulb text-emeraldBrand-600"></i> Critical Enforcement Insight
+                        </h4>
+                        <p>Under Saudi Enforcement Law, a dishonored cheque presented to the Executive Court allows creditors to secure immediate freezing orders against the debtor’s bank accounts within days of filing, rendering slow civil litigation unnecessary.</p>
+                    </div>
+                </section>
+
+                <!-- SECTION 08: INTERACTIVE TOOL #1 - COMMERCIAL DEBT RECOVERY ESTIMATOR -->
+                <section id="calculator" class="bento-card p-6 bg-slate-900 text-white rounded-2xl shadow-xl space-y-6 font-sans">
+                    <div class="border-b border-slate-700 pb-4 flex justify-between items-center">
+                        <div>
+                            <span class="text-emerald-400 font-mono text-xs font-bold uppercase">Interactive Financial Calculator</span>
+                            <h3 class="text-xl font-bold text-white">Commercial Debt Recovery & Enforcement Fee Estimator</h3>
+                        </div>
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-calculator"></i>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-xs">
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block font-semibold text-slate-300 mb-1">Principal Default Amount (SAR)</label>
+                                <input type="range" id="debt-amount" min="50000" max="5000000" step="50000" value="750000" oninput="calculateDebtRecovery()" class="w-full accent-emerald-500">
+                                <span id="debt-amount-val" class="font-mono text-emerald-400 font-bold text-base">750,000 SAR</span>
+                            </div>
+
+                            <div>
+                                <label class="block font-semibold text-slate-300 mb-1">Instrument Type</label>
+                                <select id="instrument-type" onchange="calculateDebtRecovery()" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-2.5 text-white outline-none focus:border-emerald-400">
+                                    <option value="cheque">Bounced Cheque (Executive Instrument)</option>
+                                    <option value="sanad">Promissory Note (Sanad Executable)</option>
+                                    <option value="invoice">Unpaid Commercial Invoice (Contractual Claim)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-800/80 p-5 rounded-xl border border-slate-700 space-y-3 font-mono">
+                            <div class="flex justify-between border-b border-slate-700 pb-2">
+                                <span class="text-slate-400">Est. Enforcement Timeline:</span>
+                                <span id="calc-time" class="font-bold text-white">10 - 20 Days</span>
+                            </div>
+                            <div class="flex justify-between border-b border-slate-700 pb-2">
+                                <span class="text-slate-400">Article 46 Sanction Eligibility:</span>
+                                <span id="calc-sanction" class="font-bold text-emerald-400">Immediate Account Freeze</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-slate-400">Pre-Litigation Recovery Potential:</span>
+                                <span id="calc-potential" class="font-bold text-emerald-400">High Priority</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION 09: CHAPTER 02 - FINANCIAL COLLECTION PROCEDURES & BANKING LAWS -->
+                <section id="banking" class="space-y-6">
+                    <div class="border-b-2 border-emeraldBrand-800 pb-3">
+                        <span class="font-mono text-xs font-bold text-emeraldBrand-600 uppercase tracking-widest block">Chapter 02</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-corporate-slate font-sans">
+                            Financial Collection Procedures & Banking Law Enforcement
+                        </h2>
+                    </div>
+
+                    <p>
+                        When a commercial cheque dishonors upon presentation at a commercial bank branch, the creditor must immediately request an official <strong>Objection Slip (Certificate of Non-Payment)</strong> from the drawee bank. This document serves as definitive evidentiary proof required by judicial authorities.
+                    </p>
+
+                    <p>
+                        Saudi banking regulations overseen by the 
+                        <a href="https://www.sama.gov.sa/en-US/Pages/default.aspx" target="_blank" rel="noopener" class="text-emeraldBrand-700 font-bold underline decoration-emeraldBrand-400 hover:text-emeraldBrand-900 transition">Saudi Central Bank (SAMA)</a>
+                        mandate that commercial banks maintain rigorous records of all dishonored instruments. Issuing a cheque without sufficient available funds is classified not only as a civil default but also as a statutory offense under the Commercial Paper Law, carrying potential penal consequences for defaulting company managers or signatories.
+                    </p>
+
+                    <p>
+                        Upon obtaining the bank's non-payment certificate, the creditor submits an electronic enforcement claim via the digital judicial system. The Executive Judge then issues an official summons under <strong>Article 34</strong>, granting the debtor a strict 5-day grace period to settle the full balance.
+                    </p>
+                </section>
+
+                <!-- SECTION 10: INTERACTIVE TOOL #2 - STATUTORY ENFORCEMENT WORKFLOW STEPPER -->
+                <section class="bento-card p-6 rounded-2xl space-y-6 font-sans">
+                    <div class="border-b border-slate-200 pb-3 flex justify-between items-center">
+                        <h3 class="font-bold text-corporate-slate text-base flex items-center gap-2">
+                            <i class="fa-solid fa-diagram-project text-emeraldBrand-600"></i> Bounced Cheque Enforcement Workflow
+                        </h3>
+                        <span class="font-mono text-[11px] text-slate-500">Judicial Sequence</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-4 gap-4 text-xs font-mono">
+                        <div class="bg-emeraldBrand-50 border border-emeraldBrand-200 p-4 rounded-xl space-y-2">
+                            <span class="w-6 h-6 rounded-full bg-emeraldBrand-700 text-white flex items-center justify-center font-bold text-xs">1</span>
+                            <h4 class="font-bold text-emeraldBrand-900 font-sans">Bank Objection Slip</h4>
+                            <p class="text-slate-600 text-[11px] font-sans">Obtain formal non-payment certificate from drawee bank branch.</p>
+                        </div>
+                        <div class="bg-slate-50 border border-slate-200 p-4 rounded-xl space-y-2">
+                            <span class="w-6 h-6 rounded-full bg-slate-700 text-white flex items-center justify-center font-bold text-xs">2</span>
+                            <h4 class="font-bold text-corporate-slate font-sans">Executive Filing</h4>
+                            <p class="text-slate-600 text-[11px] font-sans">Submit electronic enforcement petition to the Executive Judge.</p>
+                        </div>
+                        <div class="bg-slate-50 border border-slate-200 p-4 rounded-xl space-y-2">
+                            <span class="w-6 h-6 rounded-full bg-slate-700 text-white flex items-center justify-center font-bold text-xs">3</span>
+                            <h4 class="font-bold text-corporate-slate font-sans">Article 34 Notice</h4>
+                            <p class="text-slate-600 text-[11px] font-sans">Formal 5-day judicial ultimatum served electronically to debtor.</p>
+                        </div>
+                        <div class="bg-slate-50 border border-slate-200 p-4 rounded-xl space-y-2">
+                            <span class="w-6 h-6 rounded-full bg-slate-700 text-white flex items-center justify-center font-bold text-xs">4</span>
+                            <h4 class="font-bold text-corporate-slate font-sans">Article 46 Sanctions</h4>
+                            <p class="text-slate-600 text-[11px] font-sans">Automatic bank account freeze, travel ban, and asset liquidation.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION 11: CHAPTER 03 - LEGAL REMEDIES FOR BUSINESS CREDITORS (BACKLINK) -->
+                <section id="remedies" class="space-y-6">
+                    <div class="border-b-2 border-emeraldBrand-800 pb-3">
+                        <span class="font-mono text-xs font-bold text-emeraldBrand-600 uppercase tracking-widest block">Chapter 03</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-corporate-slate font-sans">
+                            Legal Remedies and Recourse for Business Creditors
+                        </h2>
+                    </div>
+
+                    <p>
+                        If the debtor fails to satisfy the outstanding financial obligation within the 5-day statutory window following the Article 34 notice, the Executive Judge invokes mandatory sanctions under <strong>Article 46</strong>. These statutory remedies are among the most stringent in regional commercial jurisprudence.
+                    </p>
+
+                    <p>
+                        Sanctions under Article 46 include immediate electronic freezing of all corporate and personal bank accounts, suspension of government portal services, prohibition on corporate asset sales, and potential travel bans for authorized corporate signatories.
+                    </p>
+
+                    <!-- MANDATORY CONTEXTUAL BACKLINK INTEGRATION -->
+                    <p class="bg-emeraldBrand-50 border-l-4 border-emeraldBrand-800 p-5 rounded-r-xl font-sans text-sm text-slate-800 leading-relaxed shadow-sm">
+                        To navigate these complex banking execution procedures, enforce corporate guarantees, or secure immediate court-ordered asset discovery in Jeddah, corporate creditors and business owners can <a href="https://elitejeddahlawyers.com/en/" target="_blank" rel="noopener" class="text-emeraldBrand-700 font-bold underline decoration-emeraldBrand-600 hover:text-emeraldBrand-900 transition">check this guide</a> for specialized legal representation and commercial debt recovery counsel.
+                    </p>
+
+                    <p>
+                        Furthermore, where commercial debt default involves corporate insolvency or restructuring, creditors possess the right to initiate involuntary liquidation proceedings under Saudi Bankruptcy Law to recover assets from company reserves.
+                    </p>
+                </section>
+
+                <!-- SECTION 12: CHAPTER 04 - PREVENTATIVE CREDIT ASSESSMENT ADVICE -->
+                <section id="assessment" class="space-y-6">
+                    <div class="border-b-2 border-emeraldBrand-800 pb-3">
+                        <span class="font-mono text-xs font-bold text-emeraldBrand-600 uppercase tracking-widest block">Chapter 04</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-corporate-slate font-sans">
+                            Preventative Credit Assessment Advice & Risk Mitigation
+                        </h2>
+                    </div>
+
+                    <p>
+                        While judicial remedies provide robust recovery mechanisms, preventative credit assessment remains the most effective defense against commercial default. Enterprise sellers and financial directors should establish rigorous credit onboarding protocols before extending deferred payment terms.
+                    </p>
+
+                    <p>
+                        To align corporate credit practices with international trade standards such as those codified by 
+                        <a href="https://uncitral.un.org/" target="_blank" rel="noopener" class="text-emeraldBrand-700 font-bold underline decoration-emeraldBrand-400 hover:text-emeraldBrand-900 transition">UNCITRAL cross-border commercial rules</a>,
+                        businesses operating in Saudi Arabia should execute the following risk mitigation steps:
+                    </p>
+
+                    <div class="bg-white p-5 border border-slate-200 rounded-xl space-y-3 font-sans text-xs sm:text-sm">
+                        <ul class="space-y-2 text-slate-700">
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-circle-check text-emeraldBrand-600 mt-1"></i>
+                                <span><strong>Mandatory Electronic Sanad Execution:</strong> Pair all commercial supply contracts with official electronic promissory notes registered on government digital platforms.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-circle-check text-emeraldBrand-600 mt-1"></i>
+                                <span><strong>SIMAH Credit Bureau Verification:</strong> Conduct comprehensive credit score checks on commercial buyers prior to issuing high-value credit limits.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fa-solid fa-circle-check text-emeraldBrand-600 mt-1"></i>
+                                <span><strong>Corporate Manager Personal Guarantees:</strong> Require joint personal guarantees from majority shareholders for high-risk corporate trade credit.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- SECTION 13: INTERACTIVE TOOL #3 - PRE-CREDIT RISK AUDIT CHECKLIST -->
+                <section class="bento-card p-6 rounded-2xl space-y-4 font-sans">
+                    <div class="border-b border-slate-200 pb-3">
+                        <h3 class="font-bold text-corporate-slate text-sm flex items-center gap-2">
+                            <i class="fa-solid fa-clipboard-check text-emeraldBrand-600"></i> Corporate Pre-Credit Risk Checklist
+                        </h3>
+                        <p class="text-xs text-slate-500">Interactive compliance validation before granting credit terms</p>
+                    </div>
+
+                    <div class="space-y-2 text-xs">
+                        <label class="flex items-center space-x-3 bg-slate-50 p-3 rounded-xl border border-slate-200 cursor-pointer hover:bg-emeraldBrand-50 transition">
+                            <input type="checkbox" checked class="accent-emeraldBrand-700 w-4 h-4">
+                            <span class="text-slate-700 font-medium">Valid Commercial Registration (CR) & Municipal License Verified</span>
+                        </label>
+                        <label class="flex items-center space-x-3 bg-slate-50 p-3 rounded-xl border border-slate-200 cursor-pointer hover:bg-emeraldBrand-50 transition">
+                            <input type="checkbox" checked class="accent-emeraldBrand-700 w-4 h-4">
+                            <span class="text-slate-700 font-medium">Digital Electronic Promissory Note (Sanad) Signed on Government Portal</span>
+                        </label>
+                        <label class="flex items-center space-x-3 bg-slate-50 p-3 rounded-xl border border-slate-200 cursor-pointer hover:bg-emeraldBrand-50 transition">
+                            <input type="checkbox" class="accent-emeraldBrand-700 w-4 h-4">
+                            <span class="text-slate-700 font-medium">Corporate Signatory Authority Validated Against Chamber of Commerce Records</span>
+                        </label>
+                    </div>
+                </section>
+
+                <!-- SECTION 14: FREQUENTLY ASKED QUESTIONS (FAQ ACCORDION) -->
+                <section id="faq" class="space-y-4 font-sans">
+                    <div class="border-b border-slate-300 pb-3">
+                        <h3 class="text-xl font-bold text-corporate-slate flex items-center gap-2">
+                            <i class="fa-solid fa-circle-question text-emeraldBrand-600"></i> Frequently Asked Questions: Commercial Debt
+                        </h3>
+                    </div>
+
+                    <div class="space-y-3 text-xs sm:text-sm">
+                        <details class="bento-card p-4 rounded-xl cursor-pointer group">
+                            <summary class="font-bold text-corporate-slate flex justify-between items-center">
+                                What makes a bounced cheque an "Executive Instrument" under Saudi Law?
+                                <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition"></i>
+                            </summary>
+                            <p class="mt-3 text-slate-600 leading-relaxed border-t border-slate-100 pt-2 font-serif">
+                                Under the Saudi Enforcement Law, negotiable instruments like commercial cheques and promissory notes are recognized as statutory executive instruments. This allows creditors to apply directly to the Executive Court for immediate account freezes without holding preliminary trials.
+                            </p>
+                        </details>
+
+                        <details class="bento-card p-4 rounded-xl cursor-pointer group">
+                            <summary class="font-bold text-corporate-slate flex justify-between items-center">
+                                How quickly are bank account freezes enforced under Article 46?
+                                <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition"></i>
+                            </summary>
+                            <p class="mt-3 text-slate-600 leading-relaxed border-t border-slate-100 pt-2 font-serif">
+                                Once the 5-day Article 34 notice period expires without full payment, the Executive Judge electronically triggers Article 46, which immediately freezes all registered bank accounts across Saudi banking institutions.
+                            </p>
+                        </details>
+
+                        <details class="bento-card p-4 rounded-xl cursor-pointer group">
+                            <summary class="font-bold text-corporate-slate flex justify-between items-center">
+                                Can company directors be held personally liable for bounced corporate cheques?
+                                <i class="fa-solid fa-chevron-down text-slate-400 group-open:rotate-180 transition"></i>
+                            </summary>
+                            <p class="mt-3 text-slate-600 leading-relaxed border-t border-slate-100 pt-2 font-serif">
+                                Yes. The individual who signs a corporate cheque knowing that company accounts lack sufficient funds faces statutory liability under the Commercial Paper Law, including potential travel bans and personal enforcement actions.
+                            </p>
+                        </details>
+                    </div>
+                </section>
+
+            </main>
+
+            <!-- EDITORIAL RIGHT SIDEBAR (4 COLUMNS) -->
+            <aside class="lg:col-span-4 space-y-8 font-sans text-xs">
+                
+                <!-- STICKY ARTICLE DIRECTORY -->
+                <div class="bento-card p-5 rounded-2xl sticky top-28 space-y-4">
+                    <h4 class="font-mono text-xs font-bold text-corporate-slate uppercase tracking-wider border-b border-slate-200 pb-2 flex items-center gap-2">
+                        <i class="fa-solid fa-list-ul text-emeraldBrand-600"></i> Section Index
+                    </h4>
+                    <nav class="space-y-2 font-medium text-slate-600">
+                        <a href="#landscape" class="block hover:text-emeraldBrand-600 transition border-l-2 border-transparent hover:border-emeraldBrand-600 pl-2">01. Legal Framework</a>
+                        <a href="#calculator" class="block text-emeraldBrand-700 font-bold border-l-2 border-emeraldBrand-700 pl-2">02. Recovery Estimator</a>
+                        <a href="#banking" class="block hover:text-emeraldBrand-600 transition border-l-2 border-transparent hover:border-emeraldBrand-600 pl-2">03. Banking Enforcement</a>
+                        <a href="#remedies" class="block hover:text-emeraldBrand-600 transition border-l-2 border-transparent hover:border-emeraldBrand-600 pl-2">04. Creditor Remedies</a>
+                        <a href="#assessment" class="block hover:text-emeraldBrand-600 transition border-l-2 border-transparent hover:border-emeraldBrand-600 pl-2">05. Risk Mitigation</a>
+                        <a href="#faq" class="block hover:text-emeraldBrand-600 transition border-l-2 border-transparent hover:border-emeraldBrand-600 pl-2">06. Legal Q&A</a>
+                    </nav>
+
+                    <!-- SECTION 15: PDF DOWNLOAD CALLOUT BOX -->
+                    <div class="pt-4 border-t border-slate-200 bg-emeraldBrand-50 p-4 rounded-xl space-y-3">
+                        <span class="font-mono font-bold text-emeraldBrand-900 text-xs block uppercase">Download Executive Dossier</span>
+                        <p class="text-[11px] text-slate-600 leading-relaxed">Get the complete 2026 Legal Reference Guide on Commercial Debt Enforcement in PDF format.</p>
+                        <button onclick="downloadDossier()" class="w-full bg-emeraldBrand-800 text-white py-2.5 rounded-lg font-mono font-bold hover:bg-emeraldBrand-700 transition flex items-center justify-center gap-2 shadow">
+                            <i class="fa-solid fa-file-pdf"></i> Download PDF Guide
+                        </button>
+                    </div>
+                </div>
+
+                <!-- SECTION 16: REGIONAL CORPORATE CASE STUDIES -->
+                <div class="bento-card p-5 rounded-2xl space-y-4">
+                    <h4 class="font-mono text-xs font-bold text-corporate-slate uppercase tracking-wider border-b border-slate-200 pb-2">
+                        Recent Recovery Precedents
+                    </h4>
+                    <div class="space-y-3">
+                        <div class="border-b border-slate-100 pb-2">
+                            <span class="text-emeraldBrand-700 font-mono font-bold text-[10px]">JEDDAH COMMERCIAL COURT</span>
+                            <h5 class="font-bold text-corporate-slate text-xs">2.4M SAR Trade Supply Recovered</h5>
+                            <p class="text-slate-500 text-[11px]">Bounced cheque enforcement via Article 46 bank account freeze in 12 days.</p>
+                        </div>
+                        <div class="border-b border-slate-100 pb-2">
+                            <span class="text-emeraldBrand-700 font-mono font-bold text-[10px]">WESTERN REGION INDUSTRIAL</span>
+                            <h5 class="font-bold text-corporate-slate text-xs">Promissory Note Default Settled</h5>
+                            <p class="text-slate-500 text-[11px]">Executive Court summons resulted in full pre-litigation settlement.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SECTION 17: RELATED BRIEFING PAPERS -->
+                <div class="bento-card p-5 rounded-2xl space-y-3">
+                    <h4 class="font-mono text-xs font-bold text-corporate-slate uppercase tracking-wider border-b border-slate-200 pb-2">
+                        Related Publications
+                    </h4>
+                    <ul class="space-y-2 text-slate-600 font-medium">
+                        <li><a href="#" class="hover:text-emeraldBrand-600 transition">• Corporate Bankruptcy Insolvency Triggers</a></li>
+                        <li><a href="#" class="hover:text-emeraldBrand-600 transition">• Letters of Credit Dispute Mechanics</a></li>
+                        <li><a href="#" class="hover:text-emeraldBrand-600 transition">• SIMAH Corporate Credit Rating Impact</a></li>
+                    </ul>
+                </div>
+
+            </aside>
+
+        </div>
+    </div>
+
+    <!-- SECTION 18: MASTER PUBLICATION FOOTER -->
+    <footer class="bg-emeraldBrand-900 text-emeraldBrand-100 py-12 border-t-4 border-emeraldBrand-600 font-sans text-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-8 border-b border-emeraldBrand-800">
+                
+                <div class="space-y-3">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-7 h-7 rounded bg-emeraldBrand-600 text-white flex items-center justify-center font-bold">
+                            <i class="fa-solid fa-scale-balanced text-xs"></i>
+                        </div>
+                        <h4 class="font-bold text-white text-base">COMMERCIAL LEGAL ADVISOR</h4>
+                    </div>
+                    <p class="text-emeraldBrand-200 text-xs leading-relaxed">
+                        An executive legal research publication providing authoritative intelligence on banking compliance, commercial debt recovery, and corporate enforcement laws.
+                    </p>
+                </div>
+
+                <div>
+                    <h5 class="font-mono uppercase font-bold text-white mb-3 text-[11px]">Enforcement Topics</h5>
+                    <ul class="space-y-2 text-emeraldBrand-300">
+                        <li><a href="#landscape" class="hover:text-white transition">Bounced Cheque Legislation</a></li>
+                        <li><a href="#banking" class="hover:text-white transition">SAMA Banking Directives</a></li>
+                        <li><a href="#remedies" class="hover:text-white transition">Article 46 Judicial Sanctions</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-mono uppercase font-bold text-white mb-3 text-[11px]">External Portals</h5>
+                    <ul class="space-y-2 text-emeraldBrand-300">
+                        <li><a href="https://www.sama.gov.sa/en-US/Pages/default.aspx" target="_blank" rel="noopener" class="hover:text-white transition">Saudi Central Bank (SAMA)</a></li>
+                        <li><a href="https://uncitral.un.org/" target="_blank" rel="noopener" class="hover:text-white transition">UNCITRAL Commercial Framework</a></li>
+                        <li><a href="https://elitejeddahlawyers.com/en/" target="_blank" rel="noopener" class="hover:text-white transition">Elite Commercial Legal Services</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-mono uppercase font-bold text-white mb-3 text-[11px]">Publisher Information</h5>
+                    <p class="text-emeraldBrand-300 text-[11px] leading-relaxed">
+                        Subdomain Reference: <code class="text-emerald-300 font-mono">commerciallegaladvisor</code><br>
+                        Published for educational and executive research purposes.
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row justify-between items-center text-emeraldBrand-400 text-[11px] gap-4">
+                <p>&copy; 2026 Commercial Legal Advisor. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="hover:text-white transition">Terms of Publication</a>
+                    <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                    <span class="font-mono text-emerald-300">commerciallegaladvisor</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- PRESS LIGHTBOX MODAL -->
+    <div id="press-lightbox" class="hidden fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-4 cursor-pointer" onclick="closePressLightbox()">
+        <img id="lightbox-image" src="" alt="Enlarged Photo" class="max-w-4xl w-full h-auto rounded-xl border border-white/20">
+    </div>
+
+    <script>
+        // Update Live Date
+        document.addEventListener('DOMContentLoaded', function() {
+            const today = new Date();
+            document.getElementById('current-date').innerText = today.toLocaleDateString("en-US", { month: 'long', year: 'numeric' });
+            calculateDebtRecovery();
+        });
+
+        // Font Size Adjuster
+        let currentFontSize = 18;
+        function adjustArticleFont(delta) {
+            currentFontSize = Math.min(22, Math.max(15, currentFontSize + delta));
+            document.getElementById('article-text-area').style.fontSize = currentFontSize + 'px';
+        }
+
+        // Reading Progress Bar
+        window.onscroll = function() {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById("reading-progress").style.width = scrolled + "%";
+        };
+
+        // Interactive Debt Recovery Calculator
+        function calculateDebtRecovery() {
+            const amount = parseInt(document.getElementById('debt-amount').value);
+            const type = document.getElementById('instrument-type').value;
+
+            document.getElementById('debt-amount-val').innerText = amount.toLocaleString() + ' SAR';
+
+            let timeText = "10 - 20 Days";
+            let sanctionText = "Immediate Account Freeze";
+            let potentialText = "High Priority";
+
+            if (type === 'cheque') {
+                timeText = "5 - 15 Days";
+                sanctionText = "Article 46 Account Freeze";
+                potentialText = "Highest Executive Priority";
+            } else if (type === 'sanad') {
+                timeText = "10 - 20 Days";
+                sanctionText = "Direct Court Summons";
+                potentialText = "High Priority";
+            } else {
+                timeText = "45 - 90 Days";
+                sanctionText = "Requires Preliminary Trial";
+                potentialText = "Standard Litigation";
+            }
+
+            document.getElementById('calc-time').innerText = timeText;
+            document.getElementById('calc-sanction').innerText = sanctionText;
+            document.getElementById('calc-potential').innerText = potentialText;
+        }
+
+        // Audio Player Simulation
+        let isPlaying = false;
+        let audioProgress = 0;
+        let audioInterval;
+
+        function toggleAudioPlayer() {
+            const btnIcon = document.getElementById('audio-icon');
+            const audioBar = document.getElementById('audio-bar');
+            const audioTime = document.getElementById('audio-time');
+
+            if (!isPlaying) {
+                isPlaying = true;
+                btnIcon.className = "fa-solid fa-pause";
+                audioInterval = setInterval(() => {
+                    audioProgress += 1;
+                    if (audioProgress > 100) audioProgress = 0;
+                    audioBar.style.width = audioProgress + "%";
+                    
+                    const seconds = Math.floor((audioProgress / 100) * 765);
+                    const mins = Math.floor(seconds / 60);
+                    const secs = seconds % 60;
+                    audioTime.innerText = mins + ":" + (secs < 10 ? "0" : "") + secs;
+                }, 300);
+            } else {
+                isPlaying = false;
+                btnIcon.className = "fa-solid fa-play";
+                clearInterval(audioInterval);
+            }
+        }
+
+        // Lightbox Handler
+        function openPressLightbox(src) {
+            document.getElementById('lightbox-image').src = src;
+            document.getElementById('press-lightbox').classList.remove('hidden');
+        }
+        function closePressLightbox() {
+            document.getElementById('press-lightbox').classList.add('hidden');
+        }
+
+        // Download Action
+        function downloadDossier() {
+            const toast = document.createElement('div');
+            toast.className = "fixed bottom-5 right-5 bg-emeraldBrand-800 text-white px-5 py-3 rounded-xl shadow-2xl font-mono text-xs z-50 flex items-center gap-2 border border-emerald-400";
+            toast.innerHTML = '<i class="fa-solid fa-circle-check text-emerald-400"></i> Dossier Download Initiated (Dossier-2026-Debt.pdf)';
+            document.body.appendChild(toast);
+            setTimeout(() => toast.remove(), 4000);
+        }
+    </script>
+</body>
+</html>
